@@ -18,4 +18,6 @@ Evaluating evidence or symptoms- The critical thinker is able to use reason to e
 
 A simple way to build critical thinking skills is ask yourself a  questions on any topic that isn’t completely clear to you. First, by writing the question in a coherent sentence, it forces you to identify what isn’t clear. Then, by investigating the answer to your question, you end up learning the topic at a much deeper level. During this process, you might indeed come up with more questions, but if you write these down and answer them, you will learn and exercise your critical thinking skill abilities.
 
+CITATION: 
+
 https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5
